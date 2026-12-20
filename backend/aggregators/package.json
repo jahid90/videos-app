@@ -14,7 +14,7 @@
         "nodemon": "2.0.22"
     },
     "dependencies": {
-        "@jahid90/lib-message-store": "https://gitpkg.now.sh/jahid90/libs/message-store?main",
+        "@jahid90/lib-message-store": "https://github.com/jahid90/libs/releases/download/message-store-v1.1.0/jahiduls-message-store-1.1.0.tgz",
         "bluebird": "^3.7.2",
         "knex": "^2.0.0",
         "pg": "^8.7.1",

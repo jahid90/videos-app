@@ -15,7 +15,7 @@
         "supertest": "6.3.3"
     },
     "dependencies": {
-        "@jahid90/lib-message-store": "https://gitpkg.now.sh/jahid90/libs/message-store?main",
+        "@jahid90/lib-message-store": "https://github.com/jahid90/libs/releases/download/message-store-v1.1.0/jahiduls-message-store-1.1.0.tgz",
         "bcrypt": "^5.0.1",
         "bluebird": "^3.7.2",
         "body-parser": "^1.19.1",

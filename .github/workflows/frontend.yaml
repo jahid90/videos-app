@@ -10,7 +10,7 @@ on:
     branches: [main]
     paths:
       - frontend/**
-      - .github/workflows/frontend.yml
+      - .github/workflows/frontend.yaml
 
 defaults:
   run:
@@ -33,7 +33,7 @@ jobs:
           node-version: ${{ matrix.node-version }}
           # cache: 'yarn' # can't use cache yet as it looks for lockfile in workspace and not workdir and fails for monorepos
       - name: Install pnpm
-        run: npm i -g pnpm
+        run: npm i -g pnpm@7
       - name: Install the dependencies
         run: pnpm install --frozen-lockfile
       - name: Run tests
