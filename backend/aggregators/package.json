@@ -11,7 +11,7 @@
     "license": "ISC",
     "devDependencies": {
         "dotenv": "18.0.10",
-        "nodemon": "2.0.22"
+        "nodemon": "3.1.14"
     },
     "dependencies": {
         "@jahid90/lib-message-store": "https://github.com/jahid90/libs/releases/download/message-store-v1.1.0/jahiduls-message-store-1.1.0.tgz",
