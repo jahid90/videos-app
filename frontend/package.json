@@ -16,7 +16,7 @@
     },
     "dependencies": {
         "@jahid90/lib-message-store": "https://github.com/jahid90/libs/releases/download/message-store-v1.1.0/jahiduls-message-store-1.1.0.tgz",
-        "bcrypt": "^5.0.1",
+        "bcrypt": "^6.0.0",
         "bluebird": "^3.7.2",
         "body-parser": "^1.19.1",
         "camelcase-keys": "^8.0.0",
