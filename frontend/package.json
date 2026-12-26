@@ -12,7 +12,7 @@
         "dotenv": "18.0.10",
         "jest": "29.7.0",
         "nodemon": "3.1.14",
-        "supertest": "6.3.4"
+        "supertest": "7.3.2"
     },
     "dependencies": {
         "@jahid90/lib-message-store": "https://github.com/jahid90/libs/releases/download/message-store-v1.1.0/jahiduls-message-store-1.1.0.tgz",
