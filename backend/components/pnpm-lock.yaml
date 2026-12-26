@@ -18,7 +18,7 @@ dependencies:
   bluebird: 3.7.2
   email-templates: 11.0.2
   knex: 3.3.0_pg@8.23.1
-  nodemailer: 6.7.2
+  nodemailer: 6.10.1
   nodemailer-pickup-transport: 0.1.1
   pg: 8.23.1
   uuid: 9.0.1
@@ -693,7 +693,7 @@ packages:
       html-to-text: 9.0.3
       juice: 8.1.0
       lodash: 4.17.21
-      nodemailer: 6.9.1
+      nodemailer: 6.10.1
       preview-email: 3.0.8
     transitivePeerDependencies:
       - arc-templates
@@ -1348,18 +1348,13 @@ packages:
     resolution: {integrity: sha1-zuHF92EE7Q1Xmu60XGjusVtCMgo=}
     dev: false
 
-  /nodemailer/6.7.2:
-    resolution: {integrity: sha512-Dz7zVwlef4k5R71fdmxwR8Q39fiboGbu3xgswkzGwczUfjp873rVxt1O46+Fh0j1ORnAC6L9+heI8uUpO6DT7Q==}
+  /nodemailer/6.10.1:
+    resolution: {integrity: sha512-Z+iLaBGVaSjbIzQ4pX6XV41HrooLsQ10ZWPUehGmuantvzWoDVBnmsdUcOIDM1t+yPor5pDhVlDESgOMEGxhHA==}
     engines: {node: '>=6.0.0'}
     dev: false
 
   /nodemailer/6.8.0:
     resolution: {integrity: sha512-EjYvSmHzekz6VNkNd12aUqAco+bOkRe3Of5jVhltqKhEsjw/y0PYPJfp83+s9Wzh1dspYAkUW/YNQ350NATbSQ==}
-    engines: {node: '>=6.0.0'}
-    dev: false
-
-  /nodemailer/6.9.1:
-    resolution: {integrity: sha512-qHw7dOiU5UKNnQpXktdgQ1d3OFgRAekuvbJLcdG5dnEo/GtcTHRYM7+UfJARdOFU9WUQO8OiIamgWPmiSFHYAA==}
     engines: {node: '>=6.0.0'}
     dev: false
 
@@ -1584,7 +1579,7 @@ packages:
       display-notification: 2.0.0
       get-port: 5.1.1
       mailparser: 3.6.3
-      nodemailer: 6.9.1
+      nodemailer: 6.10.1
       open: 7.4.2
       p-event: 4.2.0
       p-wait-for: 3.2.0
