@@ -16,7 +16,7 @@
     "dependencies": {
         "@jahid90/lib-message-store": "https://github.com/jahid90/libs/releases/download/message-store-v1.1.0/jahiduls-message-store-1.1.0.tgz",
         "bluebird": "^3.7.2",
-        "knex": "^2.0.0",
+        "knex": "^3.0.0",
         "pg": "^8.7.1",
         "uuid": "^9.0.0"
     }
