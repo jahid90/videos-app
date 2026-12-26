@@ -10,7 +10,7 @@
     },
     "devDependencies": {
         "dotenv": "18.0.10",
-        "jest": "29.7.0",
+        "jest": "30.5.2",
         "nodemon": "3.1.14",
         "supertest": "6.3.4"
     },
