@@ -18,7 +18,7 @@
         "@jahid90/lib-message-store": "https://github.com/jahid90/libs/releases/download/message-store-v1.1.0/jahiduls-message-store-1.1.0.tgz",
         "bcrypt": "^6.0.0",
         "bluebird": "^3.7.2",
-        "body-parser": "^1.19.1",
+        "body-parser": "^2.0.0",
         "camelcase-keys": "^10.0.0",
         "cookie-session": "^2.0.0",
         "express": "^4.17.2",
