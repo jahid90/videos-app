@@ -6,7 +6,7 @@ specifiers:
   dotenv: 18.0.10
   email-templates: ^11.0.0
   knex: ^3.0.0
-  nodemailer: ^6.7.2
+  nodemailer: ^11.0.0
   nodemailer-pickup-transport: ^0.1.1
   nodemon: 3.1.15
   pg: ^8.7.1
@@ -18,7 +18,7 @@ dependencies:
   bluebird: 3.7.2
   email-templates: 11.1.1
   knex: 3.3.0_pg@8.23.1
-  nodemailer: 6.10.1
+  nodemailer: 11.4.1
   nodemailer-pickup-transport: 0.1.1
   pg: 8.23.1
   uuid: 9.0.1
@@ -1489,6 +1489,11 @@ packages:
 
   /nodemailer/10.6.11:
     resolution: {integrity: sha512-Y5u2wkYQx/PmCG7UdN35eBSbp6SZV4fk59TRmgSWtqDFgoSZyOJI1tbCeCmyTUQGq/tmlS4Wl2an/reKg/g71Q==}
+    engines: {node: '>=20.0.0'}
+    dev: false
+
+  /nodemailer/11.4.1:
+    resolution: {integrity: sha512-Vfj6SpGMgdMBoWm9YD3Z90aNNc8Aln5fUYFeaBebKzcAsgTJ1oBqqW/QqtQOHVbBlyMkl+6W/1ms2B7tz7K+zg==}
     engines: {node: '>=20.0.0'}
     dev: false
 
