@@ -5,7 +5,8 @@
     "main": "index.js",
     "scripts": {
         "start-dev-server": "NODE_ENV=development nodemon bin/start-server -color",
-        "start": "NODE_ENV=production node bin/start-server"
+        "start": "NODE_ENV=production node bin/start-server",
+        "test": "node --test"
     },
     "author": "Jahid",
     "license": "ISC",
