@@ -10,7 +10,7 @@ specifiers:
   nodemailer-pickup-transport: ^0.1.1
   nodemon: 3.1.15
   pg: ^8.7.1
-  uuid: ^9.0.0
+  uuid: ^14.0.0
   validate.js: ^0.13.1
 
 dependencies:
@@ -21,7 +21,7 @@ dependencies:
   nodemailer: 6.10.1
   nodemailer-pickup-transport: 0.1.1
   pg: 8.23.1
-  uuid: 9.0.1
+  uuid: 14.0.3
   validate.js: 0.13.1
 
 devDependencies:
@@ -2106,6 +2106,11 @@ packages:
   /undici/7.30.5:
     resolution: {integrity: sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA==}
     engines: {node: '>=20.18.1'}
+    dev: false
+
+  /uuid/14.0.3:
+    resolution: {integrity: sha512-Sc5u1VVln93y1Xnz4R+CunOZc7R9LUcTmhj7Rc7Eg3HVcf7rVn2FOoa812fe0W8p3jD7xeoGSYbfqCGGH2B6xw==}
+    hasBin: true
     dev: false
 
   /uuid/8.3.2:
