@@ -1,4 +1,4 @@
-FROM docker.io/library/node:22-alpine AS deps
+FROM docker.io/library/node:26-alpine AS deps
 
 RUN npm install -g pnpm@7
 
@@ -6,7 +6,7 @@ WORKDIR /aggregators
 COPY package.json pnpm-lock.yaml ./
 RUN pnpm install --prod --frozen-lockfile
 
-FROM docker.io/library/node:22-alpine
+FROM docker.io/library/node:26-alpine
 
 ENV NODE_ENV=production
 
